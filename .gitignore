@@ -1,0 +1,8 @@
+# Build artifacts
+build/
+raytracer
+*.o
+*.d
+
+# Render outputs in the project root (copies live in docs/)
+/*.png
